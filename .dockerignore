@@ -1,0 +1,11 @@
+build/
+dist/
+target/
+.git/
+.github/
+*.deb
+*.exe
+*.zip
+*.AppImage
+*.msi
+*.log

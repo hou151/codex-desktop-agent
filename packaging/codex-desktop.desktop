@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Codex Desktop
+Comment=Standalone Codex desktop agent
+Exec=codex-desktop
+Icon=codex-desktop
+Terminal=false
+Categories=Development;
+Keywords=OpenAI;Codex;Chat;AI;
+StartupNotify=true
+StartupWMClass=codex-desktop

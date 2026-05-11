@@ -1,0 +1,28 @@
+FROM ubuntu:22.04
+
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    binutils \
+    build-essential \
+    ca-certificates \
+    cmake \
+    curl \
+    g++-mingw-w64-x86-64 \
+    gcc-mingw-w64-x86-64 \
+    fonts-noto-cjk \
+    nsis \
+    pkg-config \
+    tar \
+    unzip \
+    xz-utils \
+    zip \
+  && rm -rf /var/lib/apt/lists/*
+
+RUN curl -fsSL https://sh.rustup.rs | sh -s -- -y \
+    --profile minimal \
+    --default-toolchain 1.94.1
+
+ENV PATH="/root/.cargo/bin:${PATH}"
+WORKDIR /work

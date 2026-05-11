@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>codex-desktop</id>
+  <name>Codex Desktop</name>
+  <summary>Standalone desktop client for Codex app-server</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Codex Desktop is a Rust desktop client for OpenAI Codex app-server. It supports API key login,
+      Codex threads, streaming turns, command and file approvals, context injection, diff viewing,
+      plugin management, Skills toggles, MCP resources and tools, experimental features,
+      collaboration presets, and a local terminal.
+    </p>
+  </description>
+  <launchable type="desktop-id">codex-desktop.desktop</launchable>
+  <categories>
+    <category>Development</category>
+  </categories>
+  <releases>
+    <release version="0.1.0" date="2026-04-28"/>
+  </releases>
+</component>
